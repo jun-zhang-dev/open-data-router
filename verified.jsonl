@@ -1,77 +1,77 @@
-{"id": "hn", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-08-23T16:25:00.000Z", "license": "odc-by", "popularity": 574, "gated": false, "detail": "声称持续更新，但已 105 天未更新", "status": "warn"}
-{"id": "hn-api", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200", "status": "ok"}
-{"id": "clickhouse-play", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200", "status": "ok"}
-{"id": "reddit-arctic", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-08-06T17:53:23.000Z", "license": "other", "popularity": 35, "gated": false, "detail": "声称持续更新，但已 122 天未更新", "status": "warn"}
-{"id": "arctic-shift", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-11-14T11:11:27Z", "license": null, "popularity": 2020, "detail": "stars=2020", "status": "ok"}
-{"id": "stackexchange", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2023-03-08T03:37:53.000Z", "license": "cc-by-sa-4.0", "popularity": 140, "gated": false, "detail": "likes=140 dl30d=16537", "status": "ok"}
-{"id": "lobsters", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'short_id'", "status": "ok"}
-{"id": "v2ex", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'title'", "status": "ok"}
-{"id": "zhihu-kol", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2023-04-23T13:26:03.000Z", "license": null, "popularity": 267, "gated": false, "detail": "likes=267 dl30d=2621", "status": "ok"}
-{"id": "bluesky", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2024-11-28T06:38:41.000Z", "license": "apache-2.0", "popularity": 205, "gated": false, "detail": "likes=205 dl30d=1363", "status": "ok"}
-{"id": "kagi-smallweb", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-12-05T21:19:08Z", "license": "MIT", "popularity": 1759, "detail": "stars=1759", "status": "ok"}
-{"id": "awesome-public-datasets", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-12-06T18:17:47Z", "license": "MIT", "popularity": 80708, "detail": "stars=80708", "status": "ok"}
-{"id": "public-apis", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-12-05T18:29:59Z", "license": "MIT", "popularity": 503425, "detail": "stars=503425", "status": "ok"}
-{"id": "cs-video-courses", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-12-07T05:13:23Z", "license": null, "popularity": 85135, "detail": "stars=85135", "status": "ok"}
-{"id": "engineering-blogs", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2024-08-21T13:01:11Z", "license": null, "popularity": 39095, "detail": "838 天未更新", "status": "warn"}
-{"id": "chinese-independent-blogs", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-12-07T13:20:34Z", "license": "MIT", "popularity": 24697, "detail": "stars=24697", "status": "ok"}
-{"id": "ruanyf-weekly", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-12-04T14:21:48Z", "license": null, "popularity": 109461, "detail": "stars=109461", "status": "ok"}
-{"id": "awesome-rss-feeds", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-10-05T18:10:28Z", "license": "CC0-1.0", "popularity": 2913, "detail": "stars=2913", "status": "ok"}
-{"id": "awesome-newsletters", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-10-01T13:40:00Z", "license": null, "popularity": 4517, "detail": "stars=4517", "status": "ok"}
-{"id": "openalex", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 '\"meta\"'", "status": "ok"}
-{"id": "open-arxiv", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-03-24T04:18:12.000Z", "license": "cc0-1.0", "popularity": 24, "gated": false, "detail": "likes=24 dl30d=6895", "status": "ok"}
-{"id": "arxiv-latex", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-11-26T14:10:03.000Z", "license": "other", "popularity": 138, "gated": false, "detail": "likes=138 dl30d=27732", "status": "ok"}
-{"id": "semantic-scholar", "checked_at": "2026-12-07T13:21:08+00:00", "status": "warn", "detail": "HTTP 429 限流（端点存在，数据未取到）"}
-{"id": "pubmed-eutils", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'esearchresult'", "status": "ok"}
-{"id": "pubmed-hf", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2024-01-26T17:52:23.000Z", "license": "other", "popularity": 167, "gated": false, "detail": "likes=167 dl30d=773", "status": "ok"}
-{"id": "wikipedia", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2024-01-09T09:40:51.000Z", "license": "cc-by-sa-3.0,gfdl", "popularity": 1614, "gated": false, "detail": "likes=1614 dl30d=412041", "status": "ok"}
-{"id": "structured-wikipedia", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-05-19T12:54:16.000Z", "license": "cc-by-sa-4.0", "popularity": 394, "gated": false, "detail": "likes=394 dl30d=12752", "status": "ok"}
-{"id": "wikimedia-dumps", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'wikis'", "status": "ok"}
-{"id": "open-library", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-03-24T09:55:33.000Z", "license": "cc0-1.0", "popularity": 14, "gated": false, "detail": "likes=14 dl30d=3369", "status": "ok"}
-{"id": "common-corpus", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-05-06T00:28:17.000Z", "license": null, "popularity": 486, "gated": false, "detail": "likes=486 dl30d=155016", "status": "ok"}
-{"id": "institutional-books", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-08-19T20:10:57.000Z", "license": null, "popularity": 306, "gated": true, "detail": "likes=306 dl30d=20936", "status": "ok"}
-{"id": "us-pd-books", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2024-03-13T19:26:24.000Z", "license": "cc0-1.0", "popularity": 193, "gated": false, "detail": "likes=193 dl30d=539", "status": "ok"}
-{"id": "gutenberg", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'Pride'", "status": "ok"}
-{"id": "internet-archive", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'numFound'", "status": "ok"}
-{"id": "youtube-commons", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2024-06-26T08:08:14.000Z", "license": "cc-by-4.0", "popularity": 397, "gated": false, "detail": "likes=397 dl30d=15931", "status": "ok"}
-{"id": "finevideo", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-04-30T18:21:00.000Z", "license": "cc", "popularity": 404, "gated": true, "detail": "likes=404 dl30d=30639", "status": "ok"}
-{"id": "podcast-index", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'Podcast'", "status": "ok"}
-{"id": "emilia", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2025-02-28T05:41:37.000Z", "license": "cc-by-4.0", "popularity": 531, "gated": true, "detail": "likes=531 dl30d=88327", "status": "ok"}
-{"id": "gharchive", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 206", "status": "ok"}
-{"id": "open-github", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-04-09T05:04:03.000Z", "license": "odc-by", "popularity": 12, "gated": false, "detail": "声称持续更新，但已 242 天未更新", "status": "warn"}
-{"id": "the-stack-v2", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-08-03T13:24:25.000Z", "license": "other", "popularity": 718, "gated": true, "detail": "likes=718 dl30d=17688", "status": "ok"}
-{"id": "swe-chat", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-10-03T22:38:39.000Z", "license": "odc-by", "popularity": 214, "gated": true, "detail": "likes=214 dl30d=22051", "status": "ok"}
-{"id": "caselaw", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2025-06-06T03:51:23.000Z", "license": null, "popularity": 216, "gated": false, "detail": "likes=216 dl30d=8164", "status": "ok"}
-{"id": "courtlistener", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'search'", "status": "ok"}
-{"id": "au-legal", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-03-07T03:23:13.000Z", "license": "other", "popularity": 110, "gated": false, "detail": "likes=110 dl30d=7248", "status": "ok"}
-{"id": "owid", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'entity,code,year'", "status": "ok"}
-{"id": "worldbank", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'indicator'", "status": "ok"}
-{"id": "data-gov", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'dataset'", "status": "ok"}
-{"id": "sec-edgar", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-04-17T21:13:20.000Z", "license": "apache-2.0", "popularity": 53, "gated": false, "detail": "likes=53 dl30d=15289", "status": "ok"}
-{"id": "yahoo-finance", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-12-06T04:52:23.000Z", "license": "odc-by", "popularity": 180, "gated": false, "detail": "likes=180 dl30d=185082", "status": "ok"}
-{"id": "earnings-calls", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2025-05-21T20:30:30.000Z", "license": "mit", "popularity": 22, "gated": false, "detail": "564 天未更新", "status": "warn"}
-{"id": "economic-index", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-09-30T17:14:54.000Z", "license": "mit", "popularity": 603, "gated": false, "detail": "likes=603 dl30d=26402", "status": "ok"}
-{"id": "gdelt", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'export'", "status": "ok"}
-{"id": "newswire", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2025-08-30T12:43:14.000Z", "license": "cc-by-4.0", "popularity": 94, "gated": false, "detail": "likes=94 dl30d=5340", "status": "ok"}
-{"id": "common-crawl", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'CC-MAIN'", "status": "ok"}
-{"id": "fineweb", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2025-07-11T20:16:53.000Z", "license": "odc-by", "popularity": 1339, "gated": false, "detail": "likes=1339 dl30d=564016", "status": "ok"}
-{"id": "fineweb-2", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2025-10-27T18:32:07.000Z", "license": "odc-by", "popularity": 920, "gated": false, "detail": "likes=920 dl30d=296763", "status": "ok"}
-{"id": "finepdfs", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-04-03T19:19:23.000Z", "license": "odc-by", "popularity": 898, "gated": false, "detail": "likes=898 dl30d=90506", "status": "ok"}
-{"id": "chinese-webtext", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2024-12-02T08:43:03.000Z", "license": "apache-2.0", "popularity": 34, "gated": false, "detail": "likes=34 dl30d=3807", "status": "ok"}
-{"id": "amazon-reviews", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2024-12-08T22:21:49.000Z", "license": null, "popularity": 410, "gated": false, "detail": "likes=410 dl30d=300678", "status": "ok"}
-{"id": "steam-games", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-12-06T17:55:45.000Z", "license": "mit", "popularity": 104, "gated": false, "detail": "likes=104 dl30d=5945", "status": "ok"}
-{"id": "lichess", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2025-10-16T09:07:45.000Z", "license": "cc0-1.0", "popularity": 102, "gated": false, "detail": "likes=102 dl30d=83906", "status": "ok"}
-{"id": "musicbrainz", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'artists'", "status": "ok"}
-{"id": "osm", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'planet'", "status": "ok"}
-{"id": "finedna", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-10-30T17:15:34.000Z", "license": "apache-2.0", "popularity": 70, "gated": false, "detail": "likes=70 dl30d=6258", "status": "ok"}
-{"id": "ct-rate", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-11-25T09:45:46.000Z", "license": "cc-by-nc-sa-4.0", "popularity": 484, "gated": true, "detail": "likes=484 dl30d=166391", "status": "ok"}
-{"id": "nvidia-av", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-12-01T23:49:07.000Z", "license": "other", "popularity": 1294, "gated": true, "detail": "likes=1294 dl30d=298045", "status": "ok"}
-{"id": "objaverse", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-10-08T13:51:55.000Z", "license": "odc-by", "popularity": 507, "gated": false, "detail": "likes=507 dl30d=1929122", "status": "ok"}
-{"id": "egocentric-10k", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-02-16T05:58:56.000Z", "license": "apache-2.0", "popularity": 378, "gated": true, "detail": "likes=378 dl30d=444099", "status": "ok"}
-{"id": "wildchat", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-12-04T06:39:26.000Z", "license": "odc-by", "popularity": 479, "gated": false, "detail": "likes=479 dl30d=44744", "status": "ok"}
-{"id": "lmsys-chat", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2024-07-27T09:28:42.000Z", "license": null, "popularity": 1030, "gated": true, "detail": "likes=1030 dl30d=8603", "status": "ok"}
-{"id": "hle", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-01-20T22:42:17.000Z", "license": "mit", "popularity": 1195, "gated": true, "detail": "likes=1195 dl30d=93889", "status": "ok"}
-{"id": "gdpval", "checked_at": "2026-12-07T13:21:08+00:00", "updated": "2026-02-10T19:31:04.000Z", "license": null, "popularity": 597, "gated": false, "detail": "likes=597 dl30d=275062", "status": "ok"}
-{"id": "zenodo", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'hits'", "status": "ok"}
-{"id": "aws-open-data", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'Registry of Open Data'", "status": "ok"}
-{"id": "source-coop", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'Source'", "status": "ok"}
-{"id": "academic-torrents", "checked_at": "2026-12-07T13:21:08+00:00", "detail": "HTTP 200 含 'Academic Torrents'", "status": "ok"}
+{"id": "hn", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-08-23T16:25:00.000Z", "license": "odc-by", "popularity": 578, "gated": false, "detail": "声称持续更新，但已 113 天未更新", "status": "warn"}
+{"id": "hn-api", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200", "status": "ok"}
+{"id": "clickhouse-play", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200", "status": "ok"}
+{"id": "reddit-arctic", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-08-06T17:53:23.000Z", "license": "other", "popularity": 35, "gated": false, "detail": "声称持续更新，但已 130 天未更新", "status": "warn"}
+{"id": "arctic-shift", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-11-14T11:11:27Z", "license": null, "popularity": 2073, "detail": "stars=2073", "status": "ok"}
+{"id": "stackexchange", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2023-03-08T03:37:53.000Z", "license": "cc-by-sa-4.0", "popularity": 140, "gated": false, "detail": "likes=140 dl30d=22142", "status": "ok"}
+{"id": "lobsters", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'short_id'", "status": "ok"}
+{"id": "v2ex", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'title'", "status": "ok"}
+{"id": "zhihu-kol", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2023-04-23T13:26:03.000Z", "license": null, "popularity": 268, "gated": false, "detail": "likes=268 dl30d=3071", "status": "ok"}
+{"id": "bluesky", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2024-11-28T06:38:41.000Z", "license": "apache-2.0", "popularity": 205, "gated": false, "detail": "likes=205 dl30d=1521", "status": "ok"}
+{"id": "kagi-smallweb", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-13T22:58:35Z", "license": "MIT", "popularity": 1766, "detail": "stars=1766", "status": "ok"}
+{"id": "awesome-public-datasets", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-14T01:04:31Z", "license": "MIT", "popularity": 80922, "detail": "stars=80922", "status": "ok"}
+{"id": "public-apis", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-13T19:53:29Z", "license": "MIT", "popularity": 504818, "detail": "stars=504818", "status": "ok"}
+{"id": "cs-video-courses", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-13T17:14:45Z", "license": null, "popularity": 85176, "detail": "stars=85176", "status": "ok"}
+{"id": "engineering-blogs", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2024-08-21T13:01:11Z", "license": null, "popularity": 39137, "detail": "845 天未更新", "status": "warn"}
+{"id": "chinese-independent-blogs", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-14T18:23:50Z", "license": "MIT", "popularity": 24811, "detail": "stars=24811", "status": "ok"}
+{"id": "ruanyf-weekly", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-11T00:04:12Z", "license": null, "popularity": 110038, "detail": "stars=110038", "status": "ok"}
+{"id": "awesome-rss-feeds", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-10-05T18:10:28Z", "license": "CC0-1.0", "popularity": 2925, "detail": "stars=2925", "status": "ok"}
+{"id": "awesome-newsletters", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-10-01T13:40:00Z", "license": null, "popularity": 4518, "detail": "stars=4518", "status": "ok"}
+{"id": "openalex", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 '\"meta\"'", "status": "ok"}
+{"id": "open-arxiv", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-03-24T04:18:12.000Z", "license": "cc0-1.0", "popularity": 24, "gated": false, "detail": "likes=24 dl30d=6663", "status": "ok"}
+{"id": "arxiv-latex", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-12T13:24:52.000Z", "license": "other", "popularity": 138, "gated": false, "detail": "likes=138 dl30d=28985", "status": "ok"}
+{"id": "semantic-scholar", "checked_at": "2026-12-14T19:10:43+00:00", "status": "warn", "detail": "HTTP 429 限流（端点存在，数据未取到）"}
+{"id": "pubmed-eutils", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'esearchresult'", "status": "ok"}
+{"id": "pubmed-hf", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2024-01-26T17:52:23.000Z", "license": "other", "popularity": 167, "gated": false, "detail": "likes=167 dl30d=852", "status": "ok"}
+{"id": "wikipedia", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2024-01-09T09:40:51.000Z", "license": "cc-by-sa-3.0,gfdl", "popularity": 1748, "gated": false, "detail": "likes=1748 dl30d=532524", "status": "ok"}
+{"id": "structured-wikipedia", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-05-19T12:54:16.000Z", "license": "cc-by-sa-4.0", "popularity": 395, "gated": false, "detail": "likes=395 dl30d=27195", "status": "ok"}
+{"id": "wikimedia-dumps", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'wikis'", "status": "ok"}
+{"id": "open-library", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-03-24T09:55:33.000Z", "license": "cc0-1.0", "popularity": 14, "gated": false, "detail": "likes=14 dl30d=5452", "status": "ok"}
+{"id": "common-corpus", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-05-06T00:28:17.000Z", "license": null, "popularity": 486, "gated": false, "detail": "likes=486 dl30d=322563", "status": "ok"}
+{"id": "institutional-books", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-08-19T20:10:57.000Z", "license": null, "popularity": 307, "gated": true, "detail": "likes=307 dl30d=23406", "status": "ok"}
+{"id": "us-pd-books", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2024-03-13T19:26:24.000Z", "license": "cc0-1.0", "popularity": 193, "gated": false, "detail": "likes=193 dl30d=603", "status": "ok"}
+{"id": "gutenberg", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'Pride'", "status": "ok"}
+{"id": "internet-archive", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'numFound'", "status": "ok"}
+{"id": "youtube-commons", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2024-06-26T08:08:14.000Z", "license": "cc-by-4.0", "popularity": 399, "gated": false, "detail": "likes=399 dl30d=16169", "status": "ok"}
+{"id": "finevideo", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-04-30T18:21:00.000Z", "license": "cc", "popularity": 405, "gated": true, "detail": "likes=405 dl30d=43638", "status": "ok"}
+{"id": "podcast-index", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'Podcast'", "status": "ok"}
+{"id": "emilia", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2025-02-28T05:41:37.000Z", "license": "cc-by-4.0", "popularity": 555, "gated": true, "detail": "likes=555 dl30d=96088", "status": "ok"}
+{"id": "gharchive", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 206", "status": "ok"}
+{"id": "open-github", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-04-09T05:04:03.000Z", "license": "odc-by", "popularity": 12, "gated": false, "detail": "声称持续更新，但已 249 天未更新", "status": "warn"}
+{"id": "the-stack-v2", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-08-03T13:24:25.000Z", "license": "other", "popularity": 818, "gated": true, "detail": "likes=818 dl30d=14381", "status": "ok"}
+{"id": "swe-chat", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-10-03T22:38:39.000Z", "license": "odc-by", "popularity": 463, "gated": true, "detail": "likes=463 dl30d=19404", "status": "ok"}
+{"id": "caselaw", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2025-06-06T03:51:23.000Z", "license": null, "popularity": 216, "gated": false, "detail": "likes=216 dl30d=10931", "status": "ok"}
+{"id": "courtlistener", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'search'", "status": "ok"}
+{"id": "au-legal", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-03-07T03:23:13.000Z", "license": "other", "popularity": 111, "gated": false, "detail": "likes=111 dl30d=7592", "status": "ok"}
+{"id": "owid", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'entity,code,year'", "status": "ok"}
+{"id": "worldbank", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'indicator'", "status": "ok"}
+{"id": "data-gov", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'dataset'", "status": "ok"}
+{"id": "sec-edgar", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-04-17T21:13:20.000Z", "license": "apache-2.0", "popularity": 55, "gated": false, "detail": "likes=55 dl30d=28258", "status": "ok"}
+{"id": "yahoo-finance", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-14T04:56:15.000Z", "license": "odc-by", "popularity": 181, "gated": false, "detail": "likes=181 dl30d=189141", "status": "ok"}
+{"id": "earnings-calls", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2025-05-21T20:30:30.000Z", "license": "mit", "popularity": 22, "gated": false, "detail": "571 天未更新", "status": "warn"}
+{"id": "economic-index", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-09-30T17:14:54.000Z", "license": "mit", "popularity": 607, "gated": false, "detail": "likes=607 dl30d=25811", "status": "ok"}
+{"id": "gdelt", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'export'", "status": "ok"}
+{"id": "newswire", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2025-08-30T12:43:14.000Z", "license": "cc-by-4.0", "popularity": 93, "gated": false, "detail": "likes=93 dl30d=6543", "status": "ok"}
+{"id": "common-crawl", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'CC-MAIN'", "status": "ok"}
+{"id": "fineweb", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2025-07-11T20:16:53.000Z", "license": "odc-by", "popularity": 1457, "gated": false, "detail": "likes=1457 dl30d=652632", "status": "ok"}
+{"id": "fineweb-2", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2025-10-27T18:32:07.000Z", "license": "odc-by", "popularity": 989, "gated": false, "detail": "likes=989 dl30d=347809", "status": "ok"}
+{"id": "finepdfs", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-04-03T19:19:23.000Z", "license": "odc-by", "popularity": 900, "gated": false, "detail": "likes=900 dl30d=105403", "status": "ok"}
+{"id": "chinese-webtext", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2024-12-02T08:43:03.000Z", "license": "apache-2.0", "popularity": 34, "gated": false, "detail": "likes=34 dl30d=11170", "status": "ok"}
+{"id": "amazon-reviews", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2024-12-08T22:21:49.000Z", "license": null, "popularity": 415, "gated": false, "detail": "likes=415 dl30d=388601", "status": "ok"}
+{"id": "steam-games", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-13T11:39:09.000Z", "license": "mit", "popularity": 104, "gated": false, "detail": "likes=104 dl30d=6894", "status": "ok"}
+{"id": "lichess", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2025-10-16T09:07:45.000Z", "license": "cc0-1.0", "popularity": 102, "gated": false, "detail": "likes=102 dl30d=106681", "status": "ok"}
+{"id": "musicbrainz", "checked_at": "2026-12-14T19:10:43+00:00", "status": "fail", "detail": "HTTP 503"}
+{"id": "osm", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'planet'", "status": "ok"}
+{"id": "finedna", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-10-30T17:15:34.000Z", "license": "apache-2.0", "popularity": 70, "gated": false, "detail": "likes=70 dl30d=6143", "status": "ok"}
+{"id": "ct-rate", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-11-25T09:45:46.000Z", "license": "cc-by-nc-sa-4.0", "popularity": 614, "gated": true, "detail": "likes=614 dl30d=170122", "status": "ok"}
+{"id": "nvidia-av", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-09T01:24:16.000Z", "license": "other", "popularity": 1528, "gated": true, "detail": "likes=1528 dl30d=274573", "status": "ok"}
+{"id": "objaverse", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-09T01:24:05.000Z", "license": "odc-by", "popularity": 512, "gated": false, "detail": "likes=512 dl30d=2077504", "status": "ok"}
+{"id": "egocentric-10k", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-02-16T05:58:56.000Z", "license": "apache-2.0", "popularity": 379, "gated": true, "detail": "likes=379 dl30d=428069", "status": "ok"}
+{"id": "wildchat", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-12-04T06:39:26.000Z", "license": "odc-by", "popularity": 520, "gated": false, "detail": "likes=520 dl30d=65059", "status": "ok"}
+{"id": "lmsys-chat", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2024-07-27T09:28:42.000Z", "license": null, "popularity": 1172, "gated": true, "detail": "likes=1172 dl30d=12452", "status": "ok"}
+{"id": "hle", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-01-20T22:42:17.000Z", "license": "mit", "popularity": 1199, "gated": true, "detail": "likes=1199 dl30d=80016", "status": "ok"}
+{"id": "gdpval", "checked_at": "2026-12-14T19:10:43+00:00", "updated": "2026-02-10T19:31:04.000Z", "license": null, "popularity": 597, "gated": false, "detail": "likes=597 dl30d=269105", "status": "ok"}
+{"id": "zenodo", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'hits'", "status": "ok"}
+{"id": "aws-open-data", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'Registry of Open Data'", "status": "ok"}
+{"id": "source-coop", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'Source'", "status": "ok"}
+{"id": "academic-torrents", "checked_at": "2026-12-14T19:10:43+00:00", "detail": "HTTP 200 含 'Academic Torrents'", "status": "ok"}
